@@ -1,0 +1,103 @@
+.a {
+    width: 600px;
+    height: 430px;
+    background-color: rgb(10, 255, 255);
+
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+
+}
+
+.fila1 {}
+
+.cuadrito1 {
+    width: 580px;
+    height: 100px;
+    background-color: blueviolet;
+    margin: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+.fila2 {
+    width: 450px;
+    height: 20px;
+    display: flex;
+
+    flex-wrap: wrap;
+
+
+
+
+
+
+}
+
+.cuadrito2 {
+    width: 380px;
+    height: 100px;
+    background-color: rgb(248, 101, 241);
+    margin: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.cuadrito3 {
+    width: 150px;
+    height: 250px;
+    background-color: rgb(248, 101, 241);
+    margin: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+
+.fila3 {
+    display: flex;
+
+
+    justify-content: flex-end;
+
+
+
+
+
+}
+
+.cuadrito4 {
+    width: 175px;
+    height: 100px;
+    background-color: rgb(248, 101, 241);
+    margin: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.cuadrito5 {
+    width: 175px;
+    height: 100px;
+    background-color: rgb(248, 101, 241);
+    margin: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
